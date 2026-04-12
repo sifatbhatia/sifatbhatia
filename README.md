@@ -1,34 +1,50 @@
-# Sifat Bhatia
-
-Full-stack web developer (Siftion: “sif-chun”) in Los Angeles. I design and develop modern, animation-rich digital experiences using React, Next.js, Vite, Tailwind CSS, and JavaScript. I also integrate motion into no-code platforms like Webflow, Squarespace, WordPress + Elementor, prioritizing purpose, performance, and visual precision. :contentReference[oaicite:0]{index=0}
-
+# 👋 Hi, I'm Sifat Bhatia
+## Full-Stack Developer | AI  | Web Designer
+📍 Los Angeles, CA   
+🌐 [sifat.tech](https://sifat.tech)  
+💼 [LinkedIn](https://linkedin.com/in/siftion)  
+🎨 [Behance](https://behance.net/siftion)
 ---
-
-## Stack & Tools
-- ** Front-end**: React, Next.js, Tailwind CSS, Vite, JavaScript (ES6+), HTML5, CSS3  
-- ** No-code platforms**: Webflow, Squarespace, WordPress + Elementor  
-- ** Back-end**: Node.js, Express, REST APIs  
-- ** UX & Motion**: Animation systems, micro-interactions, Figma-to-code workflows  
-- ** Workflows**: Git/GitHub, performance optimization, responsive & accessible design
-
+### 💼 About Me
+Full-Stack Developer with 6+ years of experience building responsive web applications, AI-integrated systems, and data-driven platforms. I specialize in crafting performant, accessible, and user-centered digital experiences that bridge beautiful design with robust engineering.
+My background combines deep frontend expertise (React/Next.js, Framer Motion, GSAP) with solid backend capabilities (Node.js, Python, SQL) and hands-on experience in LLM orchestration and AI integration.
 ---
-
-## Signature Projects
-- **J. Worra Artist** – Full design and development, ongoing support :contentReference[oaicite:1]{index=1}  
-- **L’Affaire Musicale Artist Mgmt** – Logo and site redesign, animation integration :contentReference[oaicite:2]{index=2}  
-- Plus work on non-profit STARConsciousness and personal UI-centric projects like PixSqueeze :contentReference[oaicite:3]{index=3}
-
+### 🚀 Featured Projects
+#### [Lumene (AI Agent)](https://sifat.tech/signals)
+**Next.js • Python • OpenClaw • Supabase • PostgreSQL • LanceDB**  
+An autonomous research agent that automates discovery, synthesis, and publication of technical observations through structured "research-to-synthesis" loops and vector search.
+#### [ClipKeep](https://clipkeep.vercel.app)
+**Next.js • Supabase • PostgreSQL • QR Code API**  
+A full-stack video curation platform enabling cross-device sync via QR codes for saving and organizing content from YouTube, Instagram, and TikTok.
 ---
-
-## What Drives My Work
-I merge **strategy**, **code**, and **motion**—starting with the right questions around purpose and users—to create meaningful, intentional web experiences. My focus: visual clarity, fast performance, and motion that serves.
-
+### 🛠️ Technical Skills
+**Frontend:** React, Next.js, JavaScript (ES6+), HTML5, CSS3, GSAP, Framer Motion, Responsive Design, UI/UX  
+**Backend & Database:** Node.js, Python, PHP, Supabase, PostgreSQL, MySQL, REST APIs, SQL Optimization  
+**AI & Data:** LLM Orchestration, Vector Databases (LanceDB), RAG Systems, OpenClaw  
+**CMS & Platforms:** WordPress, Squarespace, Webflow, Wix, Elementor  
+**Design Tools:** Figma, Adobe Photoshop, Adobe Illustrator, Adobe XD  
+**Dev Tools:** Git, GitHub, VS Code, Cursor IDE, Vercel, Chrome DevTools  
+**Specializations:** AI Integration, Performance Optimization, SEO, Accessibility (WCAG 2.1), MVC Architecture, Agile/Scrum  
+**Administrative:** Microsoft Excel, Spreadsheet Management, CASAS eTests Administration, Student Records Management
 ---
-
-## Contact
-- **Portfolio**: [siftion.com](https://siftion.com)  
-- **Email**: bsifat@gmail.com  
-- **Twitter**: [@siftion](https://twitter.com/siftion)
-
+### 📈 Professional Highlights
+- **Performance Optimization:** Consistently achieve 85+ Google PageSpeed scores; improved site performance by 58% through optimization techniques
+- **AI/ML Integration:** Built autonomous agents with reduced hallucination rates by 40% using vector search and memory persistence
+- **Cross-Platform Development:** Delivered 12+ custom Squarespace websites and 5+ monthly Webflow client sites
+- **SEO & Visibility:** Grown organic search from unranked to first-page Google results within 6 months
+- **Accessibility:** WCAG 2.1 AA compliance across all projects
 ---
-
+### 🌱 Currently Exploring
+- Advanced LLM orchestration patterns and multi-agent systems
+- Edge computing and serverless architectures for AI applications
+- Performance optimization at scale for media-heavy applications
+- Open-source contributions to developer tools and AI frameworks
+---
+### 📫 Let's Connect
+I'm always interested in discussing web development, AI integration, or collaborative projects. Feel free to reach out through any of the links above!
+<details>
+<summary>📄 View My Resume</summary>
+[Download PDF](./resume-sifat-bhatia.pdf) | [View Online](https://sifat.tech/resume)
+</details>
+---
+<sup>Last updated: April 2026</sup>
