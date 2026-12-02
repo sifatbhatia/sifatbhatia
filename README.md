@@ -7,14 +7,10 @@
    </p>
 
    <p align="center">
-     <a href="https://sifat.tech"><img src="https://img.shields.io/badge/-sifat.tech-1A1918?sty
-   le=flat-square" alt="sifat.tech"></a>
-     <a href="https://linkedin.com/in/siftion"><img src="https://img.shields.io/badge/-LinkedIn
-   -1A1918?style=flat-square" alt="LinkedIn"></a>
-     <a href="https://behance.net/siftion"><img src="https://img.shields.io/badge/-Behance-1A19
-   18?style=flat-square" alt="Behance"></a>
-     <a href="https://x.com/siftion"><img src="https://img.shields.io/badge/-@siftion-1A1918?st
-   yle=flat-square" alt="X"></a>
+     <a href="https://sifat.tech"><img src="https://img.shields.io/badge/-sifat.tech-1A1918?style=flat-square" alt="sifat.tech"></a>
+     <a href="https://linkedin.com/in/siftion"><img src="https://img.shields.io/badge/-LinkedIn-1A1918?style=flat-square" alt="LinkedIn"></a>
+     <a href="https://behance.net/siftion"><img src="https://img.shields.io/badge/-Behance-1A1918?style=flat-square" alt="Behance"></a>
+     <a href="https://x.com/siftion"><img src="https://img.shields.io/badge/-@siftion-1A1918?style=flat-square" alt="X"></a>
    </p>
 
    ---
