@@ -1,76 +1,56 @@
 # Sifat Bhatia
-**Full-Stack Developer | AI Integrator | Web Designer**  
-📍 Los Angeles, CA &nbsp;|&nbsp; 🌐 [sifat.tech](https://sifat.tech) &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com/in/siftion) &nbsp;|&nbsp; 🎨 [Behance](https://behance.net/siftion)
 
----
+Designer and developer in Los Angeles. I run **Siftion**, a small studio that builds websites and apps for artists,
+agencies and creative businesses, and I build native software in my own time.
 
-## 👋 About Me
+[sifat.tech](https://sifat.tech) · [LinkedIn](https://linkedin.com/in/siftion) · [Behance](https://behance.net/siftion) · [X @siftion](https://x.com/siftion)
 
-Full-Stack Developer with 6+ years of experience building responsive web applications, AI-integrated systems, and data-driven platforms. I specialize in crafting performant, accessible, and user-centered digital experiences that bridge beautiful design with robust engineering.
+## About
 
-My background combines deep frontend expertise (React/Next.js, Framer Motion, GSAP) with solid backend capabilities (Node.js, Python, SQL) and hands-on experience in LLM orchestration and AI integration.
+I have been making websites for clients since 2018. The work usually starts in Figma, with structure and typography,
+and ends in a site people can run themselves: Webflow, WordPress and Squarespace when they fit, React and Next.js when
+the job needs more. I care about the part after launch too: content editing that doesn't break layouts, analytics,
+performance, accessibility and keeping the thing working.
 
----
+Outside client work I build software for myself, mostly native Windows apps and tools around AI agents, with the same
+taste for quiet, fast interfaces.
 
-## 🚀 Featured Projects
+Full Sail University (B.S. Web Design & Development, valedictorian). M.S. in Information Technology at Westcliff
+University, in progress.
 
-### [Lumene (AI Agent)](https://sifat.tech/signals)
-**Next.js • Python • OpenClaw • Supabase • PostgreSQL • LanceDB**
+## What I'm building
 
-An autonomous research agent that automates discovery, synthesis, and publication of technical observations through structured "research-to-synthesis" loops and vector search.
-
-### [ClipKeep](https://clipkeep.vercel.app)
-**Next.js • Supabase • PostgreSQL • QR Code API**
-
-A full-stack video curation platform enabling cross-device sync via QR codes for saving and organizing content from YouTube, Instagram, and TikTok.
-
----
-
-## 🛠️ Technical Skills
-
-| Category | Skills |
+| | |
 |---|---|
-| **Frontend** | React, Next.js, JavaScript (ES6+), HTML5, CSS3, GSAP, Framer Motion, Responsive Design, UI/UX |
-| **Backend & Database** | Node.js, Python, PHP, Supabase, PostgreSQL, MySQL, REST APIs, SQL Optimization |
-| **AI & Data** | LLM Orchestration, Vector Databases (LanceDB), RAG Systems, OpenClaw |
-| **CMS & Platforms** | WordPress, Squarespace, Webflow, Wix, Elementor |
-| **Design Tools** | Figma, Adobe Photoshop, Adobe Illustrator, Adobe XD |
-| **Dev Tools** | Git, GitHub, VS Code, Cursor IDE, Vercel, Chrome DevTools |
-| **Specializations** | AI Integration, Performance Optimization, SEO, Accessibility (WCAG 2.1), MVC Architecture, Agile/Scrum |
-| **Administrative** | Microsoft Excel, Spreadsheet Management, CASAS eTests Administration, Student Records Management |
+| [**Frange**](https://github.com/sifatbhatia/frange) | A calm client for [Hermes Agent](https://github.com/NousResearch/hermes-agent): a native Windows app, a web app and a phone app over one bridge. Steer a reply while it runs, talk to every bot, preview HTML in place. *WinUI 3, C#, Node, Expo.* |
+| [**PostFold**](https://github.com/sifatbhatia/postfold) | A fast, keyboard-first email client with real IMAP/SMTP and threading, no Electron. Windows app plus an earlier Tauri version. *WinUI 3, C#, MailKit, SQLite.* |
+| [**Namesake**](https://github.com/sifatbhatia/namesake) | A Windows screenshot tool that names each shot after what is in it, reading the screen on-device. *WinUI 3, C#, Windows OCR.* |
 
----
+## Selected work
 
-## 📈 Professional Highlights
+| | |
+|---|---|
+| [**WillCall**](https://github.com/sifatbhatia/shockpass) · [live](https://willcall.siftion.com) | Drop-style ticketing: guest checkout, organizer dashboards, rotating QR check-in. *Next.js, tRPC, Prisma, PostgreSQL, Stripe.* |
+| [**Sif's Utilities**](https://github.com/sifatbhatia/sifs-utilities) · [live](https://sifs-utils.vercel.app) | Image, PDF, video and metadata tools that run mostly in your browser (FFmpeg.wasm). *Next.js 16, React 19.* |
+| [**Siftion UI**](https://github.com/sifatbhatia/sifton-design-system) | A portable design system: JSON tokens generate the CSS; themes and documented components, no framework. *HTML, CSS, JavaScript.* |
+| [**J. Worra**](https://github.com/sifatbhatia/jworra) | A touring DJ's site, redesigned over the years and moved from Webflow to a custom build with live Spotify releases and Bandsintown dates. *Next.js, TypeScript, Tailwind.* |
+| [**Signet**](https://github.com/sifatbhatia/Siggy-Litty) · [live](https://email-signature-studio-seven.vercel.app) | An email signature generator that outputs HTML tuned for different mail clients. *TypeScript, React, Vite.* |
+| [**ClipKeep**](https://clipkeep.vercel.app) | A local-first library for saved links, with collections, search and optional sync. *Next.js, Supabase.* |
 
-- **Performance Optimization:** Consistently achieve 85+ Google PageSpeed scores; improved site performance by 58% through optimization techniques
-- **AI/ML Integration:** Built autonomous agents with reduced hallucination rates by 40% using vector search and memory persistence
-- **Cross-Platform Development:** Delivered 12+ custom Squarespace websites and 5+ monthly Webflow client sites
-- **SEO & Visibility:** Grown organic search from unranked to first-page Google results within 6 months
-- **Accessibility:** WCAG 2.1 AA compliance across all projects
+Client sites include J. Worra, Sam Blacky, Cherry Tooth, Kaysin, Miss Dre, L'Affaire Musicale, Wicked Paradise and
+STARConsciousness. I also work as a contract Webflow developer with QLO Agency.
 
----
+## What I use
 
-## 🌱 Currently Exploring
+- **Front end:** React, Next.js (App Router), TypeScript, Tailwind CSS, GSAP, Framer Motion
+- **Native:** C#, .NET, WinUI 3, Windows App SDK; some SwiftUI and Tauri
+- **Back end:** Node.js, PostgreSQL, Prisma, tRPC, Supabase, REST APIs, Stripe
+- **CMS:** Webflow, WordPress, Squarespace
+- **Design:** Figma, Adobe Creative Suite, design tokens and component libraries
+- **Practice:** accessibility, Core Web Vitals, technical SEO, cross-browser QA, Git, Vercel
 
-- Advanced LLM orchestration patterns and multi-agent systems
-- Edge computing and serverless architectures for AI applications
-- Performance optimization at scale for media-heavy applications
-- Open-source contributions to developer tools and AI frameworks
+I also work with AI coding tools, and review everything they write before it ships.
 
----
+## Press
 
-## 📫 Let's Connect
-
-I'm always interested in discussing web development, AI integration, or collaborative projects. Feel free to reach out through any of the links above!
-
-<details>
-<summary>📄 View My Resume</summary>
-
-[Download PDF](./resume-sifat-bhatia.pdf) &nbsp;|&nbsp; [View Online](https://sifat.tech/resume)
-
-</details>
-
----
-
-<sup>Last updated: April 2026</sup>
+Featured in VoyageLA, Shoutout LA and Bold Journey.
